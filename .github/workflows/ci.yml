@@ -6,7 +6,7 @@ on:
       - 'opencode-26/week1/**'
       - '.github/workflows/ci.yml'
   push:
-    branches: [main]
+    branches: [main, ci-check]
     paths:
       - 'opencode-26/week1/**'
       - '.github/workflows/ci.yml'
